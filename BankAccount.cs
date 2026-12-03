@@ -1,10 +1,10 @@
 namespace AtmSimulation;
 
-public class BankAccount
+public class BankAccount : IAccount
 {
     public string Owner { get; set; }
-    public double Balance { get; private set; }
-    private List<string> _transactionHistory;
+    public double Balance { get; protected set; }
+    protected List<string> _transactionHistory;
 
     public BankAccount(string owner, double initialBalance)
     {
@@ -23,7 +23,7 @@ public class BankAccount
         return true;
     }
 
-    public string Withdraw(double amount)
+    public virtual string Withdraw(double amount)
     {
         if (amount <= 0) return "Invalid amount!";
         if (amount > Balance) return "Insufficient balance!";

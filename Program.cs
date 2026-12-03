@@ -1,30 +1,54 @@
-﻿double balance = 1000.0;
-List<string> transactionHistory = new List<string>();
-transactionHistory.Add($"Account opened with initial balance: {balance} TL");
+﻿using AtmSimulation;
+
+Console.Write("Enter your name: ");
+string ownerName = (Console.ReadLine() ?? "User").Trim();
+
+Console.WriteLine("Select Account Type:");
+Console.WriteLine("1. Standard Checking Account");
+Console.WriteLine("2. Savings Account (10% Interest, 2% Withdrawal Fee)");
+Console.Write("Choice (1-2): ");
+string accountChoice = (Console.ReadLine() ?? "1").Trim();
+
+IAccount account;
+
+if (accountChoice == "2")
+{
+    account = new SavingsAccount(ownerName, 1000.0, 0.10);
+}
+else
+{
+    account = new BankAccount(ownerName, 1000.0);
+}
 
 while (true)
 {
-    Console.WriteLine("\n=== MINI ATM ===");
+    Console.WriteLine($"\n=== DGPAYS MINI ATM ({account.Owner}) ===");
     Console.WriteLine("1. View Balance");
     Console.WriteLine("2. Deposit Money");
     Console.WriteLine("3. Withdraw Money");
     Console.WriteLine("4. Transaction History");
-    Console.WriteLine("5. Exit");
-    Console.Write("Select an option (1-5): ");
+    if (account is SavingsAccount)
+    {
+        Console.WriteLine("5. Apply Interest");
+        Console.WriteLine("6. Exit");
+    }
+    else
+    {
+        Console.WriteLine("5. Exit");
+    }
 
+    Console.Write("Select an option: ");
     string input = (Console.ReadLine() ?? "").Trim();
 
     if (input == "1")
     {
-        Console.WriteLine($"Current balance: {balance} TL");
+        Console.WriteLine($"Current balance: {account.Balance} TL");
     }
     else if (input == "2")
     {
         Console.Write("Enter amount to deposit: ");
-        if (double.TryParse(Console.ReadLine(), out double depositAmount) && depositAmount > 0)
+        if (double.TryParse(Console.ReadLine(), out double amount) && account.Deposit(amount))
         {
-            balance += depositAmount;
-            transactionHistory.Add($"Deposited: +{depositAmount} TL | New Balance: {balance} TL");
             Console.WriteLine("Deposit successful!");
         }
         else
@@ -35,18 +59,10 @@ while (true)
     else if (input == "3")
     {
         Console.Write("Enter amount to withdraw: ");
-        if (double.TryParse(Console.ReadLine(), out double withdrawAmount) && withdrawAmount > 0)
+        if (double.TryParse(Console.ReadLine(), out double amount))
         {
-            if (withdrawAmount <= balance)
-            {
-                balance -= withdrawAmount;
-                transactionHistory.Add($"Withdrew: -{withdrawAmount} TL | New Balance: {balance} TL");
-                Console.WriteLine("Withdrawal successful!");
-            }
-            else
-            {
-                Console.WriteLine("Insufficient balance!");
-            }
+            string result = account.Withdraw(amount);
+            Console.WriteLine(result == "Success" ? "Withdrawal successful!" : result);
         }
         else
         {
@@ -55,22 +71,23 @@ while (true)
     }
     else if (input == "4")
     {
-        Console.WriteLine("\n--- Transaction History ---");
-        foreach (string item in transactionHistory)
-        {
-            Console.WriteLine(item);
-        }
+        account.PrintHistory();
     }
-    else if (input == "5")
+    else if (input == "5" && account is SavingsAccount savingsAccount)
     {
-        Console.WriteLine("Thank you for using Mini ATM. Goodbye!");
+        savingsAccount.ApplyInterest();
+        Console.WriteLine("Interest applied successfully!");
+    }
+    else if ((input == "5" && account is not SavingsAccount) || (input == "6" && account is SavingsAccount))
+    {
+        Console.WriteLine("Goodbye!");
         break;
     }
     else
     {
-        Console.WriteLine("Invalid selection. Please enter a number between 1 and 5.");
+        Console.WriteLine("Invalid option!");
     }
-        Console.WriteLine("\nPress any key to continue...");
-        Console.ReadKey();
 
+    Console.WriteLine("\nPress any key to continue...");
+    Console.ReadKey();
 }
