@@ -1,0 +1,16 @@
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\bin\Debug\net11.0\AtmSimulation.exe
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\bin\Debug\net11.0\AtmSimulation.deps.json
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\bin\Debug\net11.0\AtmSimulation.runtimeconfig.json
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\bin\Debug\net11.0\AtmSimulation.runtimeconfig.dev.json
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\bin\Debug\net11.0\AtmSimulation.dll
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\bin\Debug\net11.0\AtmSimulation.pdb
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.dll
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\refint\AtmSimulation.dll
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.pdb
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\ref\AtmSimulation.dll
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimul.32229865.Up2Date
