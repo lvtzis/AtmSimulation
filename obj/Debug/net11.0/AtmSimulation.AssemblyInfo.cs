@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AtmSimulation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a56b1a1fb6037ab81a799455b7cfa05ed88ae8d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("AtmSimulation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AtmSimulation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

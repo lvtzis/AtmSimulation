@@ -14,3 +14,4 @@ C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulati
 C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\ref\AtmSimulation.dll
 C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimul.32229865.Up2Date
+C:\Users\ASUS\Desktop\DgpaysHazirlik\AtmSimulation\obj\Debug\net11.0\AtmSimulation.sourcelink.json
